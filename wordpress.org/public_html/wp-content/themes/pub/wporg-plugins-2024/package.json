@@ -41,7 +41,7 @@
     "prop-types": "15.7.2",
     "rtlcss": "3.5.0",
     "sass": "1.49.9",
-    "webpack": "5.70.0",
+    "webpack": "5.104.1",
     "webpack-cli": "^5.1.4"
   }
 }
